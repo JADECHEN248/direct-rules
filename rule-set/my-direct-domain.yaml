@@ -21,7 +21,6 @@ payload:
   - DOMAIN-SUFFIX,ixigua.com
   - DOMAIN-SUFFIX,zijieapi.com
   - DOMAIN-SUFFIX,bytecdn.cn
-  - DOMAIN-SUFFIX,douyinhd.com
   - DOMAIN-SUFFIX,douyinvod.net
   - DOMAIN-SUFFIX,douyintc.com
   - DOMAIN-SUFFIX,douyinliving.net
@@ -42,7 +41,6 @@ payload:
   - DOMAIN-SUFFIX,wechatpay.cn
   - DOMAIN-SUFFIX,servicewechat.com
   - DOMAIN-SUFFIX,qq.com
-  - DOMAIN-SUFFIX,qqimg.com
   - DOMAIN-SUFFIX,qqmail.com
   - DOMAIN-SUFFIX,tencent.com
   - DOMAIN-SUFFIX,myqcloud.com
@@ -74,7 +72,6 @@ payload:
   - DOMAIN-SUFFIX,ele.me
   - DOMAIN-SUFFIX,pinduoduo.com
   - DOMAIN-SUFFIX,yangkeduo.com
-  - DOMAIN-SUFFIX,yangkeduo.net
   - DOMAIN-SUFFIX,pddpic.com
   - DOMAIN-SUFFIX,xiaohongshu.com
   - DOMAIN-SUFFIX,xhscdn.com
@@ -116,3 +113,16 @@ payload:
   - DOMAIN-SUFFIX,uu.easebar.com
   - DOMAIN-SUFFIX,uu100.com
   - DOMAIN-SUFFIX,uubooster.com
+  - DOMAIN-SUFFIX,aliyuncs.com
+  - DOMAIN-SUFFIX,didiglobal.com
+  - DOMAIN-SUFFIX,starrydyn.com
+  - DOMAIN-SUFFIX,xianniu.com
+  - DOMAIN-SUFFIX,qiyou.com
+  - DOMAIN-SUFFIX,uugamebooster.com
+  - DOMAIN-SUFFIX,leigod.com
+  - DOMAIN-SUFFIX,nn.com
+  - DOMAIN-SUFFIX,xunyou.com
+  - DOMAIN-SUFFIX,biubiu001.com
+  - DOMAIN-SUFFIX,akspeedy.com
+  - DOMAIN-SUFFIX,htjsq.com
+  - DOMAIN-SUFFIX,wegame.com
