@@ -21,6 +21,17 @@ payload:
   - DOMAIN-SUFFIX,ixigua.com
   - DOMAIN-SUFFIX,zijieapi.com
   - DOMAIN-SUFFIX,bytecdn.cn
+  - DOMAIN-SUFFIX,douyinhd.com
+  - DOMAIN-SUFFIX,douyinvod.net
+  - DOMAIN-SUFFIX,douyintc.com
+  - DOMAIN-SUFFIX,douyinliving.net
+  - DOMAIN-SUFFIX,yhgfb-static.com
+  - DOMAIN-SUFFIX,ttdns2.com
+  - DOMAIN-SUFFIX,ttwebview.com
+  - DOMAIN-SUFFIX,bytevcloud.com
+  - DOMAIN-SUFFIX,byteimg.net
+  - DOMAIN-SUFFIX,pstatp.net
+  - DOMAIN-SUFFIX,snssdk.net
   - DOMAIN-SUFFIX,wechat.com
   - DOMAIN-SUFFIX,weixin.com
   - DOMAIN-SUFFIX,tenpay.com
@@ -31,6 +42,7 @@ payload:
   - DOMAIN-SUFFIX,wechatpay.cn
   - DOMAIN-SUFFIX,servicewechat.com
   - DOMAIN-SUFFIX,qq.com
+  - DOMAIN-SUFFIX,qqimg.com
   - DOMAIN-SUFFIX,qqmail.com
   - DOMAIN-SUFFIX,tencent.com
   - DOMAIN-SUFFIX,myqcloud.com
@@ -56,11 +68,13 @@ payload:
   - DOMAIN-SUFFIX,alipay.com
   - DOMAIN-SUFFIX,alipayobjects.com
   - DOMAIN-SUFFIX,alicdn.com
+  - DOMAIN-SUFFIX,mmstat.com
   - DOMAIN-SUFFIX,amap.com
   - DOMAIN-SUFFIX,autonavi.com
   - DOMAIN-SUFFIX,ele.me
   - DOMAIN-SUFFIX,pinduoduo.com
   - DOMAIN-SUFFIX,yangkeduo.com
+  - DOMAIN-SUFFIX,yangkeduo.net
   - DOMAIN-SUFFIX,pddpic.com
   - DOMAIN-SUFFIX,xiaohongshu.com
   - DOMAIN-SUFFIX,xhscdn.com
